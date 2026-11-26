@@ -1,5 +1,3 @@
-This document is written in Norwegian. Arbor was made as a part of my trainee period at NHM. This is a public version of the handover document as I am finishing my time at NHM (in case the internal handover document is lost)
-
 # Overleveringsdokument: Arbor og Den Økonomisk Botaniske Samlingen (2026)
 
 Dette dokumentet gir en samlet oversikt over hvordan man laster ned, setter opp og bruker programmet **Arbor** med **Den Økonomisk Botaniske Samlingen** ved Naturhistorisk museum (UiO).
@@ -232,7 +230,8 @@ Arbor viser tydelig **hvilket ark** i `Books.xlsx` hvert forslag stammer fra:
 De opprinnelige fysiske protokollbøkene for samlingen er *«Undervisnings- og Utstillingssamling Protokoll 1»* og *«Protokoll 2»*.
 
 - **Plassering:** Kjelleren i Johannes Lids hus *(per nov. 2026)*.
-- **Når man bør slå opp i dem:** Ved tvilstilfeller der verken etikett eller de digitaliserte arkene i `Books.xlsx` gir et sikkert svar, kan man kontakte kurator for å slå opp direkte i originalprotokollene.
+- **Bruk som kilde:** Protokollbøkene bør behandles som den tidligste kilden til samlingen, med mindre det står noe annet på selve objektet eller originaletiketten.
+- **Viktig – legg bøkene tilbake:** Vær så snill å legge protokollbøkene tilbake på plass etter hver bruk. Den ene boken har tidligere vært borte i flere år, så det er ekstra viktig at de alltid settes rett tilbake.
 
 ---
 
